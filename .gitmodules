@@ -1,0 +1,4 @@
+[submodule "themes/arabesque"]
+	path = themes/arabesque
+	url = https://github.com/ArabesqueLabs/zola-theme-arabesque.git
+	branch = main

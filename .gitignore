@@ -1,0 +1,11 @@
+# Zola erzeugt die fertige Website in public/
+/public/
+
+# Temporäre Dateien
+*.tmp
+*.swp
+.DS_Store
+
+# Editor-Ordner
+.idea/
+.vscode/
