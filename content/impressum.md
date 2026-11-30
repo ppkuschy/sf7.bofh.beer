@@ -3,25 +3,21 @@ title = "Impressum"
 description = "Impressum und Verantwortliche für die Informationswebsite sf7.bofh.beer."
 +++
 
-{% <notice kind="warning" title="Vor der Veröffentlichung ausfüllen"> %}
-Dies ist eine Vorlage. Die eckigen Klammern müssen vor der Veröffentlichung durch die tatsächlichen Angaben ersetzt werden. Ein Impressum mit vollständigen Angaben ist in Deutschland verpflichtend.
-{% </notice> %}
-
 ## Angaben gemäß § 5 DDG
 
 - **Verantwortlich für den Inhalt:**
-  [Vorname Nachname]
-  [Straße und Hausnummer]
-  [Postleitzahl und Ort]
-  [Land]
+  Paul-Philipp Kuschy
+  Ruppiner Chaussee 313
+  13503 Berlin
+  Deutschland
 
 - **Kontakt:**
-  E-Mail: [sf7@bofh.beer](mailto:sf7@bofh.beer)
-  Telefon: [optional]
+  E-Mail: [hi@paul-philipp-kuschy.de](mailto:hi@paul-philipp-kuschy.de)
+  Telefon: +49 176 8502 9065
 
 ## Verantwortlich im Sinne des Presserechts
 
-[Vorname Nachname], Anschrift wie oben.
+Paul-Philipp Kuschy, Anschrift wie oben.
 
 ## Hinweis zur Community
 
