@@ -1,0 +1,214 @@
+# Konfiguration der Informationswebsite sf7.bofh.beer
+# Erstellt mit Zola (https://www.getzola.org) und dem Theme "arabesque"
+# (https://github.com/ArabesqueLabs/zola-theme-arabesque).
+#
+# Mitmachen ist ausdruecklich erwünscht: Die Inhalte liegen als Markdown unter
+# content/. Änderungen bitte per Pull Request auf GitHub einreichen.
+
+base_url = "https://sf7.bofh.beer"
+title = "SF7-Test Berlin-Brandenburg"
+description = "Planung und Koordination eines gemeinsamen Tests von LoRa Spread Factor 7 (SF7) statt SF8 im MeshCore-Netz der Regionen de-bebb, de-be und de-bb."
+author = "MeshCore Berlin-Brandenburg (de-bebb)"
+default_language = "de"
+
+compile_sass = false
+generate_feeds = true
+feed_filenames = ["atom.xml"]
+build_search_index = true
+
+theme = "arabesque"
+
+[markdown]
+# Typografische Anführungszeichen, Gedankenstriche usw. automatisch setzen.
+smart_punctuation = true
+external_links_no_referrer = true
+
+# Code in den Syntaxfarben des Designsystems (hell und dunkel).
+[markdown.highlighting]
+light_theme = "arabesque-light"
+dark_theme = "arabesque-dark"
+extra_themes = ["themes/arabesque/highlighting/arabesque-light.json", "themes/arabesque/highlighting/arabesque-dark.json"]
+add_color_scheme = false
+
+[search]
+# Der Index der Suche deckt auch deutsche Umlaute und ß ab.
+index_format = "fuse_json"
+
+[extra]
+
+author = "MeshCore Berlin-Brandenburg (de-bebb)"
+
+# --- Kopf- und Fußbereich -------------------------------------------------
+
+[extra.header]
+logo = "arabesque/theme/logo.svg"
+sticky = true
+theme_toggle = true
+language_link = false
+
+# Die Navigation, auf Deutsch ("de" ist die Standardsprache der Seite).
+[[extra.menu.de]]
+name = "Start"
+url = "/"
+
+[[extra.menu.de]]
+name = "Warum SF7?"
+url = "@/warum-sf7.md"
+
+[[extra.menu.de]]
+name = "Testplan"
+url = "@/testplan.md"
+
+[[extra.menu.de]]
+name = "FAQ"
+url = "@/faq/_index.md"
+
+[[extra.menu.de]]
+name = "Konfiguration"
+url = "@/konfiguration/_index.md"
+
+[[extra.menu.de]]
+name = "Mitmachen"
+url = "@/mitmachen.md"
+
+# Ein fester Button in der Kopfzeile.
+[extra.header.action.de]
+name = "Zum Testplan"
+url = "@/testplan.md"
+
+# --- Startseite -----------------------------------------------------------
+
+[extra.home]
+# Kein "Letzte Beiträge"-Block: Die Startseite zeigt den TL;DR und Verweise.
+section = ""
+pattern = true
+animate = true
+
+# --- Seitenaufbau ---------------------------------------------------------
+
+[extra.page]
+toc_min_headings = 4
+reading_time = true
+page_nav = true
+back_to_top_after = 0.5
+
+# --- Suche ----------------------------------------------------------------
+
+[extra.search]
+page = "@/suche.md"
+
+# --- Soziale Vorschau & schema.org ---------------------------------------
+
+[extra.social]
+enabled = true
+publisher_type = "Organization"
+same_as = ["https://github.com/ppkuschy/sf7.bofh.beer"]
+
+# --- Fußzeile -------------------------------------------------------------
+
+[extra.footer]
+lockup = false
+credit = true
+feed_link = true
+
+[[extra.footer.links.de]]
+name = "Formular"
+url = "@/formular.md"
+
+[[extra.footer.links.de]]
+name = "Bot-Anleitung"
+url = "@/bots.md"
+
+[[extra.footer.links.de]]
+name = "Impressum"
+url = "@/impressum.md"
+
+[[extra.footer.links.de]]
+name = "Datenschutz"
+url = "@/datenschutz.md"
+
+[[extra.footer.links.de]]
+name = "Quellcode auf GitHub"
+url = "https://github.com/ppkuschy/sf7.bofh.beer"
+icon = "github"
+
+[extra.footer.text]
+de = 'Die Inhalte stehen unter der MIT-Lizenz und dürfen per Pull Request erweitert werden.'
+
+# --- Deutsche Beschriftungen der Oberfläche -------------------------------
+
+[extra.i18n.de]
+skip = "Zum Inhalt springen"
+sections = "Bereiche"
+menu = "Menü"
+theme_to_dark = "Zum dunklen Design wechseln"
+theme_to_light = "Zum hellen Design wechseln"
+theme_to_system = "Dem Systemdesign folgen"
+home = "Start"
+breadcrumb = "Navigationspfad"
+on_this_page = "Auf dieser Seite"
+back_to_top = "Nach oben"
+pagination = "Seitennavigation"
+previous = "Zurück"
+next = "Weiter"
+page_n = "Seite %n"
+range = "%from bis %to von %total"
+more_pages = "Mehr lesen"
+newer = "Neuer"
+older = "Älter"
+published = "Veröffentlicht"
+updated = "Aktualisiert"
+reading_time = "%n Min. Lesezeit"
+by = "Von"
+draft = "Entwurf"
+latest = "Aktuelles"
+see_all = "Alle Einträge ansehen"
+pages_count = "Einträge"
+nothing_title = "Hier ist noch nichts"
+nothing_text = "Dieser Bereich hat noch keine Einträge."
+nothing_action = "Zur Startseite"
+not_found_title = "Seite nicht gefunden"
+not_found_text = "Die Adresse ist vielleicht falsch geschrieben, oder die Seite wurde verschoben."
+search = "Suche"
+search_label = "Diese Website durchsuchen"
+search_clear = "Suche löschen"
+search_loading = "Suche läuft …"
+search_failed = "Der Suchindex konnte nicht geladen werden. Bitte prüfe die Verbindung und versuche es erneut."
+search_retry = "Erneut versuchen"
+search_none_title = "Keine Treffer"
+search_none_text = "Zu „%q“ gibt es nichts. Versuche es mit weniger oder anderen Wörtern."
+search_results_one = "1 Treffer"
+search_results_two = "%n Treffer"
+search_results_few = "%n Treffer"
+search_results_many = "%n Treffer"
+search_results_other = "%n Treffer"
+search_results_zero = "Keine Treffer"
+copy = "Kopieren"
+copied = "Kopiert"
+copy_failed = "Kopieren hat nicht geklappt. Der Text ist markiert, du kannst ihn selbst kopieren."
+code = "Code"
+table = "Tabelle"
+new_tab = "(öffnet in einem neuen Tab)"
+feed = "Atom-Feed"
+footer_nav = "Mehr"
+copyright = "© %year %name."
+list_sep = ", "
+credit = "Erstellt mit %zola und dem Designsystem %arabesque."
+note = "Hinweis"
+done = "Fertig"
+warning = "Warnung"
+error = "Fehler"
+date_format = "d. MMMM y"
+date_locale = "de_DE"
+taxonomy_tags = "Schlagwörter"
+taxonomy_categories = "Kategorien"
+taxonomy_authors = "Autorinnen und Autoren"
+gallery_item = "Bild %n von %total"
+video = "YouTube-Video"
+pdf = "PDF-Dokument"
+pdf_download = "PDF herunterladen"
+gist_view = "Gist auf GitHub ansehen"
+instagram_view = "Diesen Beitrag auf Instagram ansehen"
+instagram = "Instagram-Beitrag"
+project_website = "Website"
+project_source = "Quellcode"
