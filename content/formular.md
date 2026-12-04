@@ -3,10 +3,12 @@ title = "Beispiel-Formular"
 description = "Eine Vorlage, mit der Interessierte ihre Teilnahme und ihre Beobachtungen zum SF7-Test einreichen können."
 +++
 
-Damit Rückmeldungen vergleichbar bleiben, haben wir eine einfache Vorlage erstellt. Du kannst sie **kopieren, ausfüllen und per E-Mail oder über die MeshCore-Kanäle** einreichen. Nicht jede Zeile muss ausgefüllt werden – hilfreich ist, was du beitragen kannst.
+Damit Rückmeldungen vergleichbar bleiben, haben wir eine einfache Vorlage erstellt. Du kannst sie **kopieren, ausfüllen und per E-Mail oder über die [MeshCore-Kanäle](@/mitmachen.md#feedback-kanale)** einreichen. Nicht jede Zeile muss ausgefüllt werden – hilfreich ist, was du beitragen kannst.
+
+Es gibt auch bereits ein [Formular zur direkten Erfassung](https://forms.gle/zoxPB9i23TiJvwBX7). (Datenschutz-Hinweis: Der Link geht zu Google Forms.)
 
 {% <notice kind="info" title="Als Datei herunterladen"> %}
-Die Vorlage gibt es auch als Markdown-Datei zum Herunterladen: [sf7-test-teilnahme.md](/formular/sf7-test-teilnahme.md). Öffne die Datei, fülle sie aus und schicke sie an [sf7@bofh.beer](mailto:sf7@bofh.beer) oder stelle den Inhalt in den MeshCore-Kanal `#sf7`.
+Die Vorlage gibt es auch als Markdown-Datei zum Herunterladen: [sf7-test-teilnahme.md](/formular/sf7-test-teilnahme.md). Öffne die Datei, fülle sie aus und schicke sie an [sf7@bofh.beer](mailto:sf7@bofh.beer).
 {% </notice> %}
 
 ## Die Vorlage zum Kopieren
@@ -61,6 +63,6 @@ Die Vorlage gibt es auch als Markdown-Datei zum Herunterladen: [sf7-test-teilnah
 
 1. Vorlage kopieren oder die [Markdown-Datei herunterladen](/formular/sf7-test-teilnahme.md).
 2. Ausfüllen – während des Tests gern laufend ergänzen.
-3. Einreichen per E-Mail an [sf7@bofh.beer](mailto:sf7@bofh.beer) oder im MeshCore-Kanal `#sf7`.
+3. Einreichen per E-Mail an [sf7@bofh.beer](mailto:sf7@bofh.beer) oder über die [Feedback-Kanäle](@/mitmachen.md#feedback-kanale).
 
 Weitere Wege findest du unter [Mitmachen](@/mitmachen.md). Wenn du deine Angaben lieber strukturiert über GitHub beitragen möchtest, ist ein Pull Request mit einer neuen Markdown-Datei ebenfalls willkommen.
