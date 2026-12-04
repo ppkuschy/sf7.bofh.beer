@@ -1,9 +1,8 @@
 # Teilnahme am SF7-Test – Rückmeldung
 
 Diese Vorlage gehört zur Informationswebsite https://sf7.bofh.beer.
-Bitte kopieren, ausfüllen und per E-Mail an sf7@bofh.beer schicken oder den
-Inhalt im MeshCore-Kanal #sf7 einstellen. Nicht jede Zeile muss ausgefüllt
-werden – hilfreich ist, was du beitragen kannst.
+Bitte kopieren, ausfüllen und per E-Mail an sf7@bofh.beer schicken oder die unter "Mitmachen" auf der Website genannten Kommunikationskanäle einreichen.
+Nicht jede Zeile muss ausgefüllt werden – hilfreich ist, was du beitragen kannst.
 
 ## A. Kontakt und Rolle
 - Name oder Rufzeichen:

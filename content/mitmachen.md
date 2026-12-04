@@ -15,16 +15,16 @@ Diskutiere über die Kanäle im Mesh und auf GitHub, melde dich als **Observer**
 | --- | --- |
 | **GitHub** – [Pull Requests & Issues](https://github.com/ppkuschy/sf7.bofh.beer) | Änderungen an dieser Website, FAQ, Testplan; Ergänzungen zu Anleitungen |
 | **E-Mail** – [sf7@bofh.beer](mailto:sf7@bofh.beer) | Rückmeldungen, Formulare, vertrauliche Hinweise |
-| **MeshCore `#sf7`** | Zentraler Austausch im Mesh; hier werden Termine und Neuigkeiten besprochen |
-| **MeshCore `#berlin`, `#brandenburg`, `#berlinbrandenburg`** | Regionale Diskussion und Ankündigungen |
-| **Telegram-Kanal** | Ankündigungen; der Einladungslink wird im Mesh in `#sf7` bekannt gegeben |
-| **Matrix-Kanal** | Austausch und spontane Abstimmung; der Raum wird in `#sf7` bekannt gegeben |
+| **MeshCore `#sf7` (scope: de-bebb)** | Ankündigungen zum Test via Bots, Bekanntgabe von Start- und Enddatum sobald bekannt, Diskussionen (beschränkt, wegen Längenbegrenzung, daher Hauptdiskussion via Telegram und Matrix) |
+| **MeshCore `#berlin` (de-be), `#brandenburg` (de-bb), `#berlinbrandenburg` (de-bebb)** | Ankündigungen zum Test via Bots, Bekanntabe von Start- und Enddatum sobald bekannt |
+| **Telegram-Kanal** [SF7 Test 2026](https://t.me/mcbbrb/2526) | Diskussionen / Abstimmungen / Austausch |
+| **Matrix-Kanal** [#meshcore:c-base.org](https://matrix.to/#/#meshcore:c-base.org) | Diskussionen / Abstimmungen / Austausch |
 
 Wenn dir ein Link fehlt, frage im MeshCore-Kanal `#sf7` nach – dort wird immer der aktuelle Stand geteilt.
 
 ## Als Observer mitmachen
 
-Observer erfassen technische Messwerte und sind für eine belastbare Auswertung entscheidend. Wenn du einen geeigneten Empfänger hast und Aufzeichnungen beisteuern kannst, melde dich über die Kanäle. Was du brauchst und worauf es ankommt, steht unter [Konfiguration für Observer](@/konfiguration/observer.md).
+Observer erfassen technische Messwerte und sind für eine belastbare Auswertung entscheidend. Wenn du einen geeigneten Observer hast und Aufzeichnungen beisteuern kannst, melde dich über die Kanäle. Was du brauchst und worauf es ankommt, steht unter [Konfiguration für Observer](@/konfiguration/observer.md).
 
 ## Als Bot-Betreiberin oder Bot-Betreiber mitmachen
 
