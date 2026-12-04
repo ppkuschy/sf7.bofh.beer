@@ -57,9 +57,7 @@ Kurz, sachlich und mit klarem Bezug zur Info-Website:
 Ein Beispieltext:
 
 ```text
-Info: In Berlin-Brandenburg ist ein gemeinsamer Test von SF7 statt SF8 geplant.
-Alle Infos, FAQ und der Testplan: https://sf7.bofh.beer
-Mach mit bei der Diskussion!
+Berlin-Brandenburg testet gemeinsam SF7. Infos zum Mitmachen: https://sf7.bofh.beer oder Kanal: #sf7
 ```
 
 ## Anforderungen an Bot-Betreibende
